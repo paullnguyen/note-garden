@@ -1,0 +1,26 @@
+filters:
+  and:
+    - file.ext == "md"
+    - file.inFolder("02 Sources/Learning")
+views:
+  - type: table
+    name: All
+    order:
+      - file.name
+      - learning_status
+      - type
+      - space
+      - creator
+      - url
+    sort:
+      - property: learning_status
+        direction: ASC
+  - type: table
+    name: Up next
+    filters:
+      and:
+        - learning_status == "queued"
+    order:
+      - file.name
+      - type
+      - creator

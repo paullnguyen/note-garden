@@ -1,0 +1,37 @@
+filters:
+  and:
+    - file.ext == "md"
+    - file.inFolder("02 Sources/Saved")
+views:
+  - type: cards
+    name: Gallery
+    image: note.cover
+    imageAspectRatio: 1.25
+    order:
+      - file.name
+      - space
+      - creator
+    sort:
+      - property: captured
+        direction: DESC
+  - type: cards
+    name: By space
+    image: note.cover
+    imageAspectRatio: 1.25
+    groupBy:
+      property: space
+      direction: ASC
+    order:
+      - file.name
+      - creator
+      - source
+  - type: table
+    name: List
+    order:
+      - file.name
+      - creator
+      - source
+      - space
+      - topics
+      - created
+      - url

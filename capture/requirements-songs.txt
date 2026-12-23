@@ -1,0 +1,2 @@
+# Only needed if you turn on "identify_songs". Sends a short audio fingerprint to Shazam.
+shazamio==0.6.0

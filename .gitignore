@@ -1,0 +1,13 @@
+.DS_Store
+__pycache__/
+venv/
+# never publish these
+youtube_*.json
+config.json
+import_*.json
+health.json
+*.log
+*.lock
+models/
+frames/
+last_ok/

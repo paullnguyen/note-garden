@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 480" role="img" aria-label="Note Garden: a voice memo, a photo, a link and a PDF drop into one folder and come out as organized, linked notes.">
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
+.t{font-size:22px;font-weight:600;fill:#1f3a2d}.s{font-size:16px;fill:#5b6f63}.m{font-family:ui-monospace,Menlo,Consolas,monospace}
+@media (prefers-reduced-motion:no-preference){
+.in{animation:drop 7s ease-in-out infinite}.i2{animation-delay:.35s}.i3{animation-delay:.7s}.i4{animation-delay:1.05s}
+.out{animation:grow 7s ease-in-out infinite}.o2{animation-delay:.3s}.o3{animation-delay:.6s}
+@keyframes drop{0%,12%{transform:translateX(0);opacity:1}32%{transform:translateX(90px);opacity:.45}78%{transform:translateX(90px);opacity:.45}92%,100%{transform:translateX(0);opacity:1}}
+@keyframes grow{0%,34%{opacity:.45;transform:translateY(8px)}50%,86%{opacity:1;transform:translateY(0)}100%{opacity:.45;transform:translateY(8px)}}}
+</style>
+<rect width="1200" height="480" rx="24" fill="#f3efe2"/>
+<text x="60" y="78" font-size="38" font-weight="700" fill="#1f3a2d">Drop anything in. Your notes sort themselves.</text>
+<g class="in"><rect x="60" y="126" width="270" height="62" rx="14" fill="#fff" stroke="#d9d2bd"/><circle cx="94" cy="157" r="14" fill="#e07a5f"/><text x="122" y="164" class="t">1 AM voice memo</text></g>
+<g class="in i2"><rect x="60" y="204" width="270" height="62" rx="14" fill="#fff" stroke="#d9d2bd"/><circle cx="94" cy="235" r="14" fill="#f2b84b"/><text x="122" y="242" class="t">Random photo</text></g>
+<g class="in i3"><rect x="60" y="282" width="270" height="62" rx="14" fill="#fff" stroke="#d9d2bd"/><circle cx="94" cy="313" r="14" fill="#5b8fb9"/><text x="122" y="320" class="t">Saved video</text></g>
+<g class="in i4"><rect x="60" y="360" width="270" height="62" rx="14" fill="#fff" stroke="#d9d2bd"/><circle cx="94" cy="391" r="14" fill="#8a7bb5"/><text x="122" y="398" class="t">PDF for "later"</text></g>
+<g fill="none" stroke="#9db5a5" stroke-width="3" stroke-linecap="round"><path d="M440 274h40m-10-9 10 9-10 9"/><path d="M706 274h40m-10-9 10 9-10 9"/></g>
+<rect x="500" y="184" width="186" height="180" rx="22" fill="#2b7a4b"/>
+<text x="593" y="262" text-anchor="middle" class="m" font-size="36" font-weight="700" fill="#fff">/file</text>
+<text x="593" y="298" text-anchor="middle" font-size="17" fill="#d8ecdf">one table,</text><text x="593" y="321" text-anchor="middle" font-size="17" fill="#d8ecdf">you approve</text>
+<g class="out"><rect x="770" y="126" width="370" height="86" rx="14" fill="#fff" stroke="#b9d3c2" stroke-width="2"/><text x="792" y="162" class="t">Start with just the chair</text><text x="792" y="190" class="s">Home · 1 to-do · links to 2 notes</text></g>
+<g class="out o2"><rect x="770" y="231" width="370" height="86" rx="14" fill="#fff" stroke="#b9d3c2" stroke-width="2"/><text x="792" y="267" class="t">Free bookshelf workshop</text><text x="792" y="295" class="s">Home · Saturday 10 AM</text></g>
+<g class="out o3"><rect x="770" y="336" width="370" height="86" rx="14" fill="#e4f1e8" stroke="#2b7a4b" stroke-width="2"/><text x="792" y="372" class="t">Small steps beat big plans</text><text x="792" y="400" class="s">An idea you keep coming back to</text></g>
+</svg>

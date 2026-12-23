@@ -1,0 +1,14 @@
+name: Something isn't working
+description: No question is too basic
+labels: [bug]
+body:
+  - type: textarea
+    attributes: { label: "What did you do, and what happened?" }
+    validations: { required: true }
+  - type: dropdown
+    attributes: { label: "Which part?", options: ["Installing", "Capture Drop", "A command, like /file", "Obsidian", "Not sure"] }
+  - type: textarea
+    attributes:
+      label: "Log (optional)"
+      description: "tail -20 ~/.note-garden/capture.log. Please remove anything private first. This page is public."
+      render: text

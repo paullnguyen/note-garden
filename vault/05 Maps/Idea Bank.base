@@ -1,0 +1,26 @@
+filters:
+  and:
+    - file.ext == "md"
+    - file.inFolder("03 Knowledge")
+views:
+  - type: table
+    name: Ideas
+    filters:
+      and:
+        - kind == "idea"
+    order:
+      - file.name
+      - idea_status
+      - space
+      - created
+    sort:
+      - property: idea_status
+        direction: ASC
+  - type: table
+    name: Everything I know
+    order:
+      - file.name
+      - kind
+      - space
+      - topics
+      - status

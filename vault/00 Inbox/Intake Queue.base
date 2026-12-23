@@ -1,0 +1,30 @@
+filters:
+  and:
+    - file.ext == "md"
+    - '!file.inFolder("System")'
+    - or:
+        - status == "raw"
+        - status == "proposed"
+views:
+  - type: table
+    name: Waiting
+    order:
+      - file.name
+      - type
+      - source
+      - space
+      - flags
+      - status
+    sort:
+      - property: captured
+        direction: DESC
+  - type: table
+    name: Needs a look
+    filters:
+      and:
+        - "!flags.isEmpty()"
+    order:
+      - file.name
+      - flags
+      - space
+      - confidence
